@@ -5,8 +5,8 @@ go 1.27.4
 require (
 	github.com/docker/go-sdk/client v0.1.0-alpha014
 	github.com/docker/go-sdk/container v0.1.0-alpha017
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 )
 
 require (
